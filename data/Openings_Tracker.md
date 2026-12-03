@@ -79,6 +79,7 @@ Tracking aerospace & MBSE job openings for Mansi Agrawal's job search.
 | NewSpace Research & Technologies | Engineering | Senior AOCS Engineer | Confirmed Bengaluru | hpYLDsGGbmjR | Lead | 4 | Not Applied | [Apply](https://newspace-talent.freshteam.com/jobs/hpYLDsGGbmjR/senior-aocs-engineer) | Draft tailored resume |
 | NewSpace Research & Technologies | Engineering | Space Systems Engineer (Jr.) | Confirmed Bengaluru | YA5RtLEt45uj | Mid/Senior | 4 | Not Applied | [Apply](https://newspace-talent.freshteam.com/jobs/YA5RtLEt45uj/space-systems-engineer-jr) | Draft tailored resume |
 | Acron Aviation | Engineering | Embedded Software Engineer | Bengaluru | 68948129-e73e-4f26-b05b-5d8abbc09dcf | Mid/Senior | 3 | Not Applied | [Apply](https://jobs.lever.co/acronaviation/68948129-e73e-4f26-b05b-5d8abbc09dcf) | Review job description |
+| Collins Aerospace (RTX) | Systems Engineering | Lead Engineer - Systems Engineer | IN-KA-BENGALURU-NORTHGATE ~ Sy No 2/2 Venkatala Village ~ SY NO 2/2 VENKATALA VILLAGE, Yelahanka Hobli | 01891911 | Lead | 5 | Not Applied | [Apply](https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/IN-KA-BENGALURU-NORTHGATE--Sy-No-22-Venkatala-Village--SY-NO-22-VENKATALA-VILLAGE-Yelahanka-Hobli/Lead-Engineer---Systems-Engineer_01891911) | Draft tailored resume |
 
 ## Legend — What Each Column Captures
 
