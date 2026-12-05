@@ -22,7 +22,7 @@
     "next_action": "Apply via Green Aero #roles modal highlighting MS Aerospace (Georgia Tech), Eco-Modular Aircraft & MALE UAV design",
     "link_status": "active",
     "link_http_code": 200,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "company_category": "Startup / Emerging",
     "url_type": "board_role_anchor"
   },
@@ -49,7 +49,7 @@
     "next_action": "Apply via Green Aero #roles modal emphasizing UAV systems architecture & integration",
     "link_status": "active",
     "link_http_code": 200,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "company_category": "Startup / Emerging",
     "url_type": "board_role_anchor"
   },
@@ -76,7 +76,7 @@
     "next_action": "Evaluate aerospace QMS / certification leadership overlap with Boeing & Collins experience",
     "link_status": "active",
     "link_http_code": 200,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "company_category": "Startup / Emerging",
     "url_type": "board_role_anchor"
   },
@@ -103,7 +103,7 @@
     "next_action": "Review Airbound Flight Systems JD for systems vs board-design balance",
     "link_status": "active",
     "link_http_code": 200,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "company_category": "Startup / Emerging",
     "url_type": "direct_requisition"
   },
@@ -131,7 +131,7 @@
     "next_action": "Assess OBC hardware-software systems leadership fit",
     "link_status": "active",
     "link_http_code": 200,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "company_category": "Startup / Emerging",
     "url_type": "direct_requisition"
   },
@@ -158,7 +158,7 @@
     "next_action": "Inspect Kula JD for requirements/V&V overlap with aerospace systems engineering",
     "link_status": "active",
     "link_http_code": 200,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "company_category": "Startup / Emerging",
     "url_type": "direct_requisition"
   },
@@ -185,7 +185,7 @@
     "next_action": "Run /apply DIGANTARA-19952 to review satellite electronics systems scope",
     "link_status": "active",
     "link_http_code": 200,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "company_category": "Startup / Emerging",
     "url_type": "direct_requisition"
   },
@@ -213,7 +213,7 @@
     "next_action": "Evaluate electrical/avionics overlap with Boeing 777-8F electrical/electronic subsystems experience",
     "link_status": "active",
     "link_http_code": 200,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "company_category": "Enterprise / OEM",
     "url_type": "direct_requisition",
     "date_posted": "2026-09-21"
@@ -241,7 +241,7 @@
     "next_action": "Review full Lever JD and tailor resume around certified avionics systems architecture",
     "link_status": "active",
     "link_http_code": 200,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "company_category": "Enterprise / OEM",
     "url_type": "direct_requisition",
     "date_posted": "2026-09-21"
@@ -273,7 +273,7 @@
     "next_action": "Run /apply ACRON-1d14f824 highlighting Boeing 777-8F technical coordination, DOORS, and ARP4754A leadership",
     "link_status": "active",
     "link_http_code": 200,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "company_category": "Enterprise / OEM",
     "url_type": "direct_requisition",
     "date_posted": "2026-09-28"
@@ -301,7 +301,7 @@
     "last_updated": "2026-11-24",
     "next_action": "Draft tailored cover note highlighting executable SysML models from ConOps",
     "link_status": "rate_limited",
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "company_category": "Enterprise / OEM",
     "url_type": "direct_requisition",
     "link_http_code": 429,
@@ -331,11 +331,11 @@
     "date_discovered": "2026-11-24",
     "last_updated": "2026-11-24",
     "next_action": "Draft tailored resume emphasizing Boeing 777-8F digital thread & requirements leadership - top priority",
-    "link_status": "rate_limited",
-    "link_last_checked": "2026-12-03",
+    "link_status": "active",
+    "link_last_checked": "2026-12-05",
     "company_category": "Enterprise / OEM",
     "url_type": "direct_requisition",
-    "link_http_code": 429,
+    "link_http_code": 200,
     "date_posted": "2026-11-19"
   },
   {
@@ -392,7 +392,7 @@
     "last_updated": "2026-11-24",
     "next_action": "High priority UAV/HAPS lead role - submit direct application",
     "link_status": "active",
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "company_category": "Startup / Emerging",
     "url_type": "direct_requisition",
     "link_http_code": 200
@@ -422,7 +422,7 @@
     "last_updated": "2026-11-24",
     "next_action": "High priority eVTOL lead role - prepare tailored application",
     "link_status": "active",
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "company_category": "Startup / Emerging",
     "url_type": "direct_requisition",
     "link_http_code": 200
@@ -450,7 +450,7 @@
     "last_updated": "2026-11-24",
     "next_action": "Submit application via Airbus Workday portal",
     "link_status": "rate_limited",
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "company_category": "Enterprise / OEM",
     "url_type": "direct_requisition",
     "link_http_code": 429,
@@ -479,7 +479,7 @@
     "last_updated": "2026-11-24",
     "next_action": "Submit application via Airbus Workday portal",
     "link_status": "rate_limited",
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "company_category": "Enterprise / OEM",
     "url_type": "direct_requisition",
     "link_http_code": 429,
@@ -509,7 +509,7 @@
     "last_updated": "2026-11-24",
     "next_action": "Review job description for avionics interface match",
     "link_status": "rate_limited",
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "company_category": "Enterprise / OEM",
     "url_type": "direct_requisition",
     "link_http_code": 429,
@@ -540,7 +540,7 @@
     "last_updated": "2026-11-24",
     "next_action": "Apply via BuiltIn portal or cross-reference on Collins Workday",
     "link_status": "active",
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "company_category": "Enterprise / OEM",
     "url_type": "direct_requisition",
     "link_http_code": 200
@@ -568,7 +568,7 @@
     "last_updated": "2026-11-24",
     "next_action": "Submit application via Digantara Kula ATS portal",
     "link_status": "active",
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "company_category": "Startup / Emerging",
     "url_type": "direct_requisition",
     "link_http_code": 200
@@ -597,7 +597,7 @@
     "last_updated": "2026-11-24",
     "next_action": "Check for senior/lead V&V opening at Acron Bengaluru",
     "link_status": "dead",
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "company_category": "Enterprise / OEM",
     "url_type": "direct_requisition",
     "link_http_code": 404,
@@ -625,7 +625,7 @@
     "last_updated": "2026-11-24",
     "next_action": "Secondary priority: technical tooling rather than core systems architecture",
     "link_status": "rate_limited",
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "company_category": "Enterprise / OEM",
     "url_type": "direct_requisition",
     "link_http_code": 429,
@@ -1348,7 +1348,7 @@
     "next_action": "Draft tailored resume",
     "link_status": "rate_limited",
     "link_http_code": 429,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "date_posted": "2026-11-25"
   },
   {
@@ -1374,7 +1374,7 @@
     "next_action": "Review job description",
     "link_status": "rate_limited",
     "link_http_code": 429,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "date_posted": "2026-11-26"
   },
   {
@@ -1398,9 +1398,9 @@
     "date_discovered": "2026-11-28",
     "last_updated": "2026-11-28",
     "next_action": "Draft tailored resume",
-    "link_status": "rate_limited",
-    "link_http_code": 429,
-    "link_last_checked": "2026-12-03",
+    "link_status": "active",
+    "link_http_code": 200,
+    "link_last_checked": "2026-12-05",
     "date_posted": "2026-11-25"
   },
   {
@@ -1426,7 +1426,7 @@
     "next_action": "Draft tailored resume",
     "link_status": "rate_limited",
     "link_http_code": 429,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "date_posted": "2026-11-25"
   },
   {
@@ -1452,7 +1452,7 @@
     "next_action": "Review job description",
     "link_status": "rate_limited",
     "link_http_code": 429,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "date_posted": "2026-11-23"
   },
   {
@@ -1478,7 +1478,7 @@
     "next_action": "Review job description",
     "link_status": "rate_limited",
     "link_http_code": 429,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "date_posted": "2026-11-18"
   },
   {
@@ -1504,7 +1504,7 @@
     "next_action": "Review job description",
     "link_status": "rate_limited",
     "link_http_code": 429,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "date_posted": "2026-11-18"
   },
   {
@@ -1531,7 +1531,7 @@
     "next_action": "Draft tailored resume",
     "link_status": "rate_limited",
     "link_http_code": 429,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "date_posted": "2026-11-26"
   },
   {
@@ -1562,7 +1562,7 @@
     "next_action": "Draft tailored resume",
     "link_status": "rate_limited",
     "link_http_code": 429,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "date_posted": "2026-11-11"
   },
   {
@@ -1598,7 +1598,7 @@
     "next_action": "Draft tailored resume",
     "link_status": "rate_limited",
     "link_http_code": 429,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "date_posted": "2026-11-11"
   },
   {
@@ -1634,7 +1634,7 @@
     "next_action": "Draft tailored resume",
     "link_status": "rate_limited",
     "link_http_code": 429,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "date_posted": "2026-11-11"
   },
   {
@@ -1662,7 +1662,7 @@
     "next_action": "Draft tailored resume",
     "link_status": "rate_limited",
     "link_http_code": 429,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "date_posted": "2026-11-27"
   },
   {
@@ -1691,7 +1691,7 @@
     "next_action": "Draft tailored resume",
     "link_status": "rate_limited",
     "link_http_code": 429,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "date_posted": "2026-11-27"
   },
   {
@@ -1720,7 +1720,7 @@
     "next_action": "Draft tailored resume",
     "link_status": "rate_limited",
     "link_http_code": 429,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "date_posted": "2026-11-27"
   },
   {
@@ -1746,7 +1746,7 @@
     "next_action": "Review job description",
     "link_status": "rate_limited",
     "link_http_code": 429,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "date_posted": "2026-11-27"
   },
   {
@@ -1775,7 +1775,7 @@
     "next_action": "Draft tailored resume",
     "link_status": "rate_limited",
     "link_http_code": 429,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "date_posted": "2026-11-26"
   },
   {
@@ -1801,7 +1801,7 @@
     "next_action": "Review job description",
     "link_status": "rate_limited",
     "link_http_code": 429,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "date_posted": "2026-11-26"
   },
   {
@@ -1830,7 +1830,7 @@
     "next_action": "Draft tailored resume",
     "link_status": "rate_limited",
     "link_http_code": 429,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "date_posted": "2026-11-26"
   },
   {
@@ -1858,7 +1858,7 @@
     "next_action": "Draft tailored resume",
     "link_status": "rate_limited",
     "link_http_code": 429,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "date_posted": "2026-11-26"
   },
   {
@@ -1886,7 +1886,7 @@
     "next_action": "Draft tailored resume",
     "link_status": "rate_limited",
     "link_http_code": 429,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "date_posted": "2026-11-26"
   },
   {
@@ -1912,7 +1912,7 @@
     "next_action": "Review job description",
     "link_status": "rate_limited",
     "link_http_code": 429,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "date_posted": "2026-11-26"
   },
   {
@@ -1938,7 +1938,7 @@
     "next_action": "Review job description",
     "link_status": "rate_limited",
     "link_http_code": 429,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "date_posted": "2026-11-26"
   },
   {
@@ -1962,7 +1962,7 @@
     "next_action": "Draft tailored resume",
     "link_status": "active",
     "link_http_code": 200,
-    "link_last_checked": "2026-12-03"
+    "link_last_checked": "2026-12-05"
   },
   {
     "id": "NEWSPACE-aqHS6f_BSwAY",
@@ -1985,7 +1985,7 @@
     "next_action": "Draft tailored resume",
     "link_status": "active",
     "link_http_code": 200,
-    "link_last_checked": "2026-12-03"
+    "link_last_checked": "2026-12-05"
   },
   {
     "id": "NEWSPACE-hpYLDsGGbmjR",
@@ -2008,7 +2008,7 @@
     "next_action": "Draft tailored resume",
     "link_status": "active",
     "link_http_code": 200,
-    "link_last_checked": "2026-12-03"
+    "link_last_checked": "2026-12-05"
   },
   {
     "id": "NEWSPACE-YA5RtLEt45uj",
@@ -2031,7 +2031,7 @@
     "next_action": "Draft tailored resume",
     "link_status": "active",
     "link_http_code": 200,
-    "link_last_checked": "2026-12-03"
+    "link_last_checked": "2026-12-05"
   },
   {
     "id": "ACRON-68948129-e73e-4f26-b05b-5d8abbc09dcf",
@@ -2056,7 +2056,7 @@
     "next_action": "Review job description",
     "link_status": "active",
     "link_http_code": 200,
-    "link_last_checked": "2026-12-03",
+    "link_last_checked": "2026-12-05",
     "date_posted": "2026-08-10"
   },
   {
@@ -2087,6 +2087,6 @@
     "next_action": "Draft tailored resume",
     "link_status": "rate_limited",
     "link_http_code": 429,
-    "link_last_checked": "2026-12-03"
+    "link_last_checked": "2026-12-05"
   }
 ]
