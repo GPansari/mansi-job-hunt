@@ -92,6 +92,7 @@ Tracking aerospace & MBSE job openings for Mansi Agrawal's job search.
 | Airbus India | Systems Engineering | Multisystem Physical Architecture – Engineer | Bangalore Area | JR10461598 | Lead | 4 | Not Applied | [Apply](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Bangalore-Area/Multisystem-Physical-Architecture---Engineer_JR10461598) | Draft tailored resume |
 | Airbus India | Systems Engineering | Multisystem Physical Architecture – Engineer | Bangalore Area | JR10461497 | Lead | 3 | Not Applied | [Apply](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Bangalore-Area/Multisystem-Physical-Architecture---Engineer_JR10461497-1) | Review job description |
 | Airbus India | Systems Engineering | Associate Engineer - Systems Design (Formal V&V) | Bangalore Area | JR10462302 | Mid/Senior | 5 | Not Applied | [Apply](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Bangalore-Area/Associate-Engineer---Systems-Design--Formal-V-V-_JR10462302) | Draft tailored resume |
+| Airbus India | Systems Engineering | System Engineer – Configuration Management and System Design | Bangalore Area | JR10462518 | Mid/Senior | 4 | Not Applied | [Apply](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Bangalore-Area/System-Engineer---Configuration-Management-and-System-Design_JR10462518-1) | Draft tailored resume |
 
 ## Legend — What Each Column Captures
 
